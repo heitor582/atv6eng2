@@ -1,6 +1,6 @@
 # Revisão da entrega — Parte 2 (3 pontos)
 
-Conferência realizada em 19/11/2026 contra `parte2-laboratorio.pdf`, especialmente os itens 5 e 6. Não é previsão ou garantia de nota; a Parte 1 não foi avaliada aqui.
+Conferência concluída em 21/11/2026 contra `parte2-laboratorio.pdf`, especialmente os itens 5 e 6. Não é previsão ou garantia de nota; a Parte 1 não foi avaliada aqui.
 
 ## Rubrica
 
@@ -12,7 +12,7 @@ Conferência realizada em 19/11/2026 contra `parte2-laboratorio.pdf`, especialme
 | Backend Livros | 0,45 | Cinco endpoints, vínculo validado no POST e troca de autor no PUT. Filtro por autor como extra. |
 | Testes | 0,45 | Dois testes unitários por controller, integração do vínculo e extras. Após a revisão: 10 testes passando; regressão da data também passou em UTC. |
 | Frontend React | 0,45 | Quatro componentes, serviços, seis rotas e seleção de autor. npm ci, build e npm start validados; fluxo pela API através do proxy também validado. |
-| Docker + CI + README | 0,30 | Arquivos presentes. Execução remota fix #2 aprovada com os três jobs. README corrigido para corresponder ao histórico real. Novas alterações locais ainda precisam de execução remota. |
+| Docker + CI + README | 0,30 | Arquivos presentes. Execução remota fix readme #4, commit 170f2d2, aprovada nos três jobs, incluindo as correções de data e proxy. README corrigido para corresponder ao histórico real. |
 
 ## Erros encontrados e corrigidos
 
@@ -25,8 +25,6 @@ Conferência realizada em 19/11/2026 contra `parte2-laboratorio.pdf`, especialme
 - **Resolver com o professor a ausência de branches/PRs/reviews.** A justificativa não substitui automaticamente um requisito obrigatório. Não fabricar revisões ou histórico retroativo. O critério inteiro vale 0,45 ponto; o desconto efetivo é decisão do professor.
 - **Refazer o print dos testes diretamente no terminal** após `cd backend && mvn test`, mostrando BUILD SUCCESS e os 10 testes. A imagem 01 atual é uma captura de uma página de logs e tem apenas os 9 testes anteriores.
 - **Refazer o print da API diretamente em curl, Postman ou Swagger**, mostrando criação de autor e livro vinculado (201). A imagem 06 atual apresenta logs em uma página auxiliar e ainda contém a data antiga incorreta.
-- **Atualizar os prints de Autores (02 e 03)**: mostram a data anterior de 20/06/1839. O sistema corrigido preserva 21/06/1839.
-- Enviar as correções locais, aguardar o CI passar novamente e atualizar a captura 07. O sucesso de fix #2 comprova a versão anterior às correções desta revisão, não os arquivos novos.
 - Confirmar acesso do professor ao repositório e enviar pelo canal indicado. Nenhum node_modules, target ou build está versionado.
 
 ## Evidências de validação desta revisão
@@ -34,7 +32,8 @@ Conferência realizada em 19/11/2026 contra `parte2-laboratorio.pdf`, especialme
 - `prints/testes-revisao.txt`: saída real do Maven com 10 testes, zero falhas, BUILD SUCCESS.
 - `prints/api-revisao.txt`: chamadas reais pelo proxy do React, com criação, consulta, vínculo e exclusão; data histórica preservada.
 - `npm ci` e `npm run build`: concluídos com sucesso; `npm start` compilou.
-- Sem Docker local. A aceitação em PostgreSQL/containers após a mudança de persistência deverá ser confirmada pelo próximo CI.
+- Sem Docker local. Aceitação remota em PostgreSQL/containers confirmada na execução #4: https://github.com/heitor582/atv6eng2/actions/runs/44514254013 .
+- Capturas 02 e 03 atualizadas com a data correta; capturas 07 e 08 atualizadas com o CI atual. Para estas duas capturas locais foi usado o Java 24 instalado, com as classes compiladas para Java 17 e H2; a validação de Java 17 permanece nos testes e no CI.
 
 ## Bônus
 

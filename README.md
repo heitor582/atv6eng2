@@ -135,7 +135,7 @@ Entregar:
 - Print real da API criando um livro vinculado a um autor.
 - Print da aba Actions após a execução remota.
 
-AWS não é exigida. As evidências estão em `prints/`; veja `REVISAO-ENTREGA.md` para o resultado da conferência e as pendências. A execução `fix #2` do GitHub Actions aprovou backend, frontend e aceitação em containers. Correções locais posteriores àquela execução precisam ser enviadas e verificadas novamente no CI.
+AWS não é exigida. As evidências estão em `prints/`; veja `REVISAO-ENTREGA.md` para o resultado da conferência e as pendências. A execução `fix readme #4` (commit `170f2d2`) aprovou backend, frontend e aceitação em containers, incluindo as correções da revisão final.
 
 ## Extras incluídos na main
 
